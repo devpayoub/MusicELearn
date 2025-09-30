@@ -1,0 +1,504 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exemples de Styles Dimouzika</title>
+    <link rel="stylesheet" href="./index.css">
+    <style>
+        body {
+            padding: 2rem;
+            background: #f8fafc;
+        }
+        .example-section {
+            margin: 3rem 0;
+            padding: 2rem;
+            background: white;
+            border-radius: 1rem;
+            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+        }
+        .example-title {
+            font-size: 1.5rem;
+            font-weight: 600;
+            color: var(--dimouzika-turquoise);
+            margin-bottom: 1rem;
+            border-bottom: 2px solid var(--dimouzika-turquoise);
+            padding-bottom: 0.5rem;
+        }
+        .example-grid {
+            display: grid;
+            gap: 1rem;
+            margin: 1rem 0;
+        }
+        .example-item {
+            padding: 1rem;
+            border: 1px solid #e5e7eb;
+            border-radius: 0.5rem;
+            background: #f9fafb;
+        }
+        .code-block {
+            background: #1f2937;
+            color: #f3f4f6;
+            padding: 1rem;
+            border-radius: 0.5rem;
+            font-family: 'Courier New', monospace;
+            font-size: 0.875rem;
+            overflow-x: auto;
+            margin: 0.5rem 0;
+        }
+    </style>
+</head>
+<body>
+    <header class="text-center mb-8">
+        <h1 class="text-gradient-turquoise" style="font-size: 3rem; margin-bottom: 1rem;">
+            🎵 Exemples de Styles Dimouzika
+        </h1>
+        <p style="font-size: 1.25rem; color: #6b7280;">
+            Découvrez tous les composants et utilitaires disponibles
+        </p>
+    </header>
+
+    <!-- Boutons -->
+    <section class="example-section">
+        <h2 class="example-title">🔘 Boutons</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Bouton Principal</h4>
+                <button class="btn-dimouzika btn-primary">S'inscrire</button>
+                <div class="code-block">btn-dimouzika btn-primary</div>
+            </div>
+            <div class="example-item">
+                <h4>Bouton Secondaire</h4>
+                <button class="btn-dimouzika btn-secondary">En savoir plus</button>
+                <div class="code-block">btn-dimouzika btn-secondary</div>
+            </div>
+            <div class="example-item">
+                <h4>Bouton Outline</h4>
+                <button class="btn-dimouzika btn-outline">Découvrir</button>
+                <div class="code-block">btn-dimouzika btn-outline</div>
+            </div>
+            <div class="example-item">
+                <h4>Bouton Fantôme</h4>
+                <button class="btn-dimouzika btn-ghost">Annuler</button>
+                <div class="code-block">btn-dimouzika btn-ghost</div>
+            </div>
+        </div>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));">
+            <div class="example-item">
+                <h4>Petit</h4>
+                <button class="btn-dimouzika btn-primary btn-sm">Petit</button>
+                <div class="code-block">btn-sm</div>
+            </div>
+            <div class="example-item">
+                <h4>Normal</h4>
+                <button class="btn-dimouzika btn-primary">Normal</button>
+                <div class="code-block">taille par défaut</div>
+            </div>
+            <div class="example-item">
+                <h4>Grand</h4>
+                <button class="btn-dimouzika btn-primary btn-lg">Grand</button>
+                <div class="code-block">btn-lg</div>
+            </div>
+            <div class="example-item">
+                <h4>Icône</h4>
+                <button class="btn-dimouzika btn-primary btn-icon">❤️</button>
+                <div class="code-block">btn-icon</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cartes -->
+    <section class="example-section">
+        <h2 class="example-title">🎴 Cartes</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+            <div class="example-item">
+                <h4>Carte Simple</h4>
+                <div class="card-dimouzika">
+                    <h3>Cours de Piano</h3>
+                    <p>Apprenez le piano avec nos professeurs experts.</p>
+                </div>
+                <div class="code-block">card-dimouzika</div>
+            </div>
+            <div class="example-item">
+                <h4>Carte Cours</h4>
+                <div class="card-course">
+                    <div class="card-course-image" style="background: linear-gradient(45deg, var(--dimouzika-turquoise), var(--dimouzika-bleu-ciel)); height: 150px; display: flex; align-items: center; justify-content: center; color: white; font-size: 2rem;">
+                        🎹
+                        <div class="card-course-badge">Nouveau</div>
+                    </div>
+                    <div class="card-course-content">
+                        <h3>Piano Débutant</h3>
+                        <p>Parfait pour commencer votre aventure musicale.</p>
+                    </div>
+                </div>
+                <div class="code-block">card-course</div>
+            </div>
+            <div class="example-item">
+                <h4>Carte Témoignage</h4>
+                <div class="card-testimonial">
+                    <p>Dimouzika a transformé ma passion pour la musique en véritable expertise!</p>
+                    <footer style="margin-top: 1rem; font-weight: 600; color: var(--dimouzika-turquoise);">
+                        — Sarah Mansouri
+                    </footer>
+                </div>
+                <div class="code-block">card-testimonial</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Badges -->
+    <section class="example-section">
+        <h2 class="example-title">🏷️ Badges</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));">
+            <div class="example-item">
+                <h4>Turquoise</h4>
+                <span class="badge-dimouzika badge-turquoise">Débutant</span>
+                <div class="code-block">badge-turquoise</div>
+            </div>
+            <div class="example-item">
+                <h4>Orange</h4>
+                <span class="badge-dimouzika badge-orange">Populaire</span>
+                <div class="code-block">badge-orange</div>
+            </div>
+            <div class="example-item">
+                <h4>Bleu Ciel</h4>
+                <span class="badge-dimouzika badge-bleu-ciel">Avancé</span>
+                <div class="code-block">badge-bleu-ciel</div>
+            </div>
+            <div class="example-item">
+                <h4>Succès</h4>
+                <span class="badge-dimouzika badge-success">Terminé</span>
+                <div class="code-block">badge-success</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Animations -->
+    <section class="example-section">
+        <h2 class="example-title">🎬 Animations</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Fade In Up</h4>
+                <div class="animate-fade-in-up" style="background: var(--dimouzika-turquoise); color: white; padding: 2rem; border-radius: 0.5rem; text-align: center;">
+                    Animation
+                </div>
+                <div class="code-block">animate-fade-in-up</div>
+            </div>
+            <div class="example-item">
+                <h4>Hover Lift</h4>
+                <div class="hover-lift" style="background: var(--dimouzika-orange); color: white; padding: 2rem; border-radius: 0.5rem; text-align: center; cursor: pointer;">
+                    Survolez-moi
+                </div>
+                <div class="code-block">hover-lift</div>
+            </div>
+            <div class="example-item">
+                <h4>Float</h4>
+                <div class="animate-float" style="background: var(--dimouzika-bleu-ciel); color: white; padding: 2rem; border-radius: 50%; text-align: center; width: 80px; height: 80px; display: flex; align-items: center; justify-content: center; margin: 0 auto;">
+                    🎵
+                </div>
+                <div class="code-block">animate-float</div>
+            </div>
+            <div class="example-item">
+                <h4>Music Note</h4>
+                <div class="animate-music-note" style="background: var(--dimouzika-terre-cuite); color: white; padding: 1rem; border-radius: 50%; text-align: center; width: 60px; height: 60px; display: flex; align-items: center; justify-content: center; margin: 0 auto; font-size: 1.5rem;">
+                    🎶
+                </div>
+                <div class="code-block">animate-music-note</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gradients -->
+    <section class="example-section">
+        <h2 class="example-title">🌈 Gradients</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Gradient Turquoise</h4>
+                <div class="gradient-turquoise" style="height: 100px; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                    Turquoise
+                </div>
+                <div class="code-block">gradient-turquoise</div>
+            </div>
+            <div class="example-item">
+                <h4>Gradient Orange</h4>
+                <div class="gradient-orange" style="height: 100px; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: white; font-weight: 600;">
+                    Orange
+                </div>
+                <div class="code-block">gradient-orange</div>
+            </div>
+            <div class="example-item">
+                <h4>Gradient Hero</h4>
+                <div class="gradient-hero" style="height: 100px; border-radius: 0.5rem; display: flex; align-items: center; justify-content: center; color: var(--dimouzika-turquoise); font-weight: 600;">
+                    Hero
+                </div>
+                <div class="code-block">gradient-hero</div>
+            </div>
+            <div class="example-item">
+                <h4>Texte Gradient</h4>
+                <h3 class="text-gradient-turquoise" style="font-size: 2rem; text-align: center;">
+                    Dimouzika
+                </h3>
+                <div class="code-block">text-gradient-turquoise</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Patterns -->
+    <section class="example-section">
+        <h2 class="example-title">🔳 Patterns</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Dots</h4>
+                <div class="pattern-dots" style="height: 100px; border-radius: 0.5rem; border: 1px solid #e5e7eb;"></div>
+                <div class="code-block">pattern-dots</div>
+            </div>
+            <div class="example-item">
+                <h4>Grid</h4>
+                <div class="pattern-grid" style="height: 100px; border-radius: 0.5rem; border: 1px solid #e5e7eb;"></div>
+                <div class="code-block">pattern-grid</div>
+            </div>
+            <div class="example-item">
+                <h4>Music</h4>
+                <div class="pattern-music" style="height: 100px; border-radius: 0.5rem; border: 1px solid #e5e7eb;"></div>
+                <div class="code-block">pattern-music</div>
+            </div>
+            <div class="example-item">
+                <h4>Waves</h4>
+                <div class="pattern-waves" style="height: 100px; border-radius: 0.5rem; border: 1px solid #e5e7eb; position: relative; overflow: hidden;"></div>
+                <div class="code-block">pattern-waves</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Ombres -->
+    <section class="example-section">
+        <h2 class="example-title">🌑 Ombres</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));">
+            <div class="example-item">
+                <h4>Shadow Dimouzika</h4>
+                <div class="shadow-dimouzika" style="height: 80px; background: white; border-radius: 0.5rem; margin: 1rem;"></div>
+                <div class="code-block">shadow-dimouzika</div>
+            </div>
+            <div class="example-item">
+                <h4>Shadow Large</h4>
+                <div class="shadow-dimouzika-lg" style="height: 80px; background: white; border-radius: 0.5rem; margin: 1rem;"></div>
+                <div class="code-block">shadow-dimouzika-lg</div>
+            </div>
+            <div class="example-item">
+                <h4>Shadow Turquoise</h4>
+                <div class="shadow-turquoise" style="height: 80px; background: white; border-radius: 0.5rem; margin: 1rem;"></div>
+                <div class="code-block">shadow-turquoise</div>
+            </div>
+            <div class="example-item">
+                <h4>Shadow Glow</h4>
+                <div class="shadow-glow" style="height: 80px; background: white; border-radius: 0.5rem; margin: 1rem;"></div>
+                <div class="code-block">shadow-glow</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Formulaires -->
+    <section class="example-section">
+        <h2 class="example-title">📝 Formulaires</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));">
+            <div class="example-item">
+                <h4>Champs de base</h4>
+                <div class="form-group">
+                    <label class="form-label">Nom complet</label>
+                    <input type="text" class="form-input" placeholder="Votre nom">
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Email</label>
+                    <input type="email" class="form-input" placeholder="votre@email.com">
+                </div>
+                <div class="code-block">form-group + form-label + form-input</div>
+            </div>
+            <div class="example-item">
+                <h4>Textarea et Select</h4>
+                <div class="form-group">
+                    <label class="form-label">Message</label>
+                    <textarea class="form-input form-textarea" rows="3" placeholder="Votre message"></textarea>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Niveau</label>
+                    <select class="form-input form-select">
+                        <option>Débutant</option>
+                        <option>Intermédiaire</option>
+                        <option>Avancé</option>
+                    </select>
+                </div>
+                <div class="code-block">form-textarea + form-select</div>
+            </div>
+            <div class="example-item">
+                <h4>Checkbox et Radio</h4>
+                <div class="form-group">
+                    <label class="form-label">
+                        <input type="checkbox" class="form-checkbox">
+                        J'accepte les conditions
+                    </label>
+                </div>
+                <div class="form-group">
+                    <label class="form-label">Notifications :</label>
+                    <label style="display: block; margin: 0.5rem 0;">
+                        <input type="radio" name="notif" style="margin-right: 0.5rem;">
+                        Email
+                    </label>
+                    <label style="display: block;">
+                        <input type="radio" name="notif" style="margin-right: 0.5rem;">
+                        SMS
+                    </label>
+                </div>
+                <div class="code-block">form-checkbox</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Visualiseur Musical -->
+    <section class="example-section">
+        <h2 class="example-title">🎵 Composants Musicaux</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));">
+            <div class="example-item">
+                <h4>Visualiseur Audio</h4>
+                <div class="music-visualizer" style="justify-content: center; margin: 2rem 0;">
+                    <div class="music-bar" style="height: 20px;"></div>
+                    <div class="music-bar" style="height: 35px;"></div>
+                    <div class="music-bar" style="height: 15px;"></div>
+                    <div class="music-bar" style="height: 40px;"></div>
+                    <div class="music-bar" style="height: 25px;"></div>
+                    <div class="music-bar" style="height: 30px;"></div>
+                    <div class="music-bar" style="height: 20px;"></div>
+                    <div class="music-bar" style="height: 35px;"></div>
+                </div>
+                <div class="code-block">music-visualizer + music-bar</div>
+            </div>
+            <div class="example-item">
+                <h4>Notes Flottantes</h4>
+                <div class="floating-notes" style="height: 120px; position: relative; background: linear-gradient(135deg, rgba(0, 183, 199, 0.1), rgba(93, 173, 226, 0.1)); border-radius: 0.5rem;">
+                    <span class="floating-note" style="position: absolute; top: 50%; font-size: 1.5rem;">🎵</span>
+                    <span class="floating-note" style="position: absolute; top: 30%; font-size: 1.2rem;">🎶</span>
+                    <span class="floating-note" style="position: absolute; top: 70%; font-size: 1.8rem;">🎼</span>
+                    <span class="floating-note" style="position: absolute; top: 40%; font-size: 1.3rem;">🎹</span>
+                </div>
+                <div class="code-block">floating-notes + floating-note</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Loading States -->
+    <section class="example-section">
+        <h2 class="example-title">⏳ États de Chargement</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Spinner</h4>
+                <div class="loading-spinner" style="margin: 1rem auto;"></div>
+                <div class="code-block">loading-spinner</div>
+            </div>
+            <div class="example-item">
+                <h4>Points</h4>
+                <div class="loading-dots" style="justify-content: center; margin: 1rem 0;">
+                    <div class="loading-dot"></div>
+                    <div class="loading-dot"></div>
+                    <div class="loading-dot"></div>
+                </div>
+                <div class="code-block">loading-dots + loading-dot</div>
+            </div>
+            <div class="example-item">
+                <h4>Progress</h4>
+                <div class="progress-bar" style="margin: 1rem 0;">
+                    <div class="progress-fill loading-progress" style="width: 60%;"></div>
+                </div>
+                <div class="code-block">progress-bar + progress-fill</div>
+            </div>
+            <div class="example-item">
+                <h4>Bouton Loading</h4>
+                <button class="btn-dimouzika btn-primary btn-loading">Chargement...</button>
+                <div class="code-block">btn-loading</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Utilitaires -->
+    <section class="example-section">
+        <h2 class="example-title">🛠️ Utilitaires</h2>
+        <div class="example-grid" style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));">
+            <div class="example-item">
+                <h4>Glassmorphism</h4>
+                <div class="glass" style="height: 100px; padding: 1rem; background-image: linear-gradient(45deg, var(--dimouzika-turquoise), var(--dimouzika-orange)); border-radius: 0.5rem;">
+                    <div class="glass" style="height: 100%; border-radius: 0.25rem; display: flex; align-items: center; justify-content: center; color: #1f2937; font-weight: 600;">
+                        Glass Effect
+                    </div>
+                </div>
+                <div class="code-block">glass</div>
+            </div>
+            <div class="example-item">
+                <h4>Line Clamp</h4>
+                <p class="line-clamp-3" style="background: #f3f4f6; padding: 1rem; border-radius: 0.5rem;">
+                    Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua. Ut enim ad minim veniam, quis nostrud exercitation ullamco laboris nisi ut aliquip ex ea commodo consequat. Duis aute irure dolor in reprehenderit in voluptate velit esse cillum dolore eu fugiat nulla pariatur.
+                </p>
+                <div class="code-block">line-clamp-3</div>
+            </div>
+            <div class="example-item">
+                <h4>Center</h4>
+                <div style="height: 100px; background: #f3f4f6; border-radius: 0.5rem;" class="center">
+                    <div style="background: var(--dimouzika-turquoise); color: white; padding: 1rem; border-radius: 0.25rem;">
+                        Centré
+                    </div>
+                </div>
+                <div class="code-block">center</div>
+            </div>
+            <div class="example-item">
+                <h4>Interactive</h4>
+                <div class="interactive" style="background: var(--dimouzika-bleu-ciel); color: white; padding: 1rem; border-radius: 0.5rem; text-align: center;">
+                    Survolez-moi
+                </div>
+                <div class="code-block">interactive</div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="text-center" style="margin-top: 4rem; padding: 2rem; background: var(--dimouzika-turquoise); color: white; border-radius: 1rem;">
+        <h3 style="margin-bottom: 1rem;">🎵 Dimouzika Club - House of Music</h3>
+        <p>Système de design CSS complet et moderne</p>
+    </footer>
+
+    <script>
+        // Ajouter des interactions pour les exemples
+        document.addEventListener('DOMContentLoaded', function() {
+            // Animer les éléments au scroll
+            const observerOptions = {
+                threshold: 0.1,
+                rootMargin: '0px 0px -100px 0px'
+            };
+
+            const observer = new IntersectionObserver(function(entries) {
+                entries.forEach(entry => {
+                    if (entry.isIntersecting) {
+                        entry.target.style.opacity = '1';
+                        entry.target.style.transform = 'translateY(0)';
+                    }
+                });
+            }, observerOptions);
+
+            document.querySelectorAll('.example-section').forEach(section => {
+                section.style.opacity = '0';
+                section.style.transform = 'translateY(20px)';
+                section.style.transition = 'opacity 0.6s ease, transform 0.6s ease';
+                observer.observe(section);
+            });
+
+            // Relancer les animations au clic
+            document.querySelectorAll('[class*="animate-"]').forEach(element => {
+                element.addEventListener('click', function() {
+                    const animationClass = Array.from(this.classList).find(cls => cls.startsWith('animate-'));
+                    if (animationClass) {
+                        this.classList.remove(animationClass);
+                        setTimeout(() => {
+                            this.classList.add(animationClass);
+                        }, 10);
+                    }
+                });
+            });
+        });
+    </script>
+</body>
+</html>

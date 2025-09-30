@@ -1,0 +1,557 @@
+/* 🎬 Animations Dimouzika - Système d'animations CSS natives et Framer Motion */
+
+/* ===== KEYFRAMES PERSONNALISÉES ===== */
+
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideInLeft {
+  from {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(50px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes bounceIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.3);
+  }
+  50% {
+    opacity: 1;
+    transform: scale(1.05);
+  }
+  70% {
+    transform: scale(0.9);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes rotateIn {
+  from {
+    opacity: 0;
+    transform: rotate(-180deg);
+  }
+  to {
+    opacity: 1;
+    transform: rotate(0);
+  }
+}
+
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-10px);
+  }
+}
+
+@keyframes pulse-glow {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 20px rgba(0, 183, 199, 0.3);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 40px rgba(0, 183, 199, 0.6);
+  }
+}
+
+@keyframes musicNote {
+  0%, 100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-15px) rotate(5deg);
+  }
+  50% {
+    transform: translateY(-8px) rotate(-3deg);
+  }
+  75% {
+    transform: translateY(-20px) rotate(8deg);
+  }
+}
+
+@keyframes waveMotion {
+  0% {
+    transform: scaleY(1);
+  }
+  50% {
+    transform: scaleY(1.5);
+  }
+  100% {
+    transform: scaleY(1);
+  }
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+@keyframes gradientShift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+@keyframes ripple {
+  0% {
+    transform: scale(0);
+    opacity: 1;
+  }
+  100% {
+    transform: scale(4);
+    opacity: 0;
+  }
+}
+
+@keyframes typewriter {
+  from {
+    width: 0;
+  }
+  to {
+    width: 100%;
+  }
+}
+
+@keyframes blink {
+  0%, 50% {
+    opacity: 1;
+  }
+  51%, 100% {
+    opacity: 0;
+  }
+}
+
+/* ===== CLASSES D'ANIMATION ===== */
+
+.animate-fade-in-up {
+  animation: fadeInUp 0.6s ease-out forwards;
+}
+
+.animate-slide-in-left {
+  animation: slideInLeft 0.8s ease-out forwards;
+}
+
+.animate-slide-in-right {
+  animation: slideInRight 0.8s ease-out forwards;
+}
+
+.animate-scale-in {
+  animation: scaleIn 0.6s ease-out forwards;
+}
+
+.animate-bounce-in {
+  animation: bounceIn 0.8s ease-out forwards;
+}
+
+.animate-rotate-in {
+  animation: rotateIn 0.8s ease-out forwards;
+}
+
+.animate-float {
+  animation: float 3s ease-in-out infinite;
+}
+
+.animate-pulse-glow {
+  animation: pulse-glow 2s ease-in-out infinite;
+}
+
+.animate-music-note {
+  animation: musicNote 4s ease-in-out infinite;
+}
+
+.animate-wave {
+  animation: waveMotion 0.8s ease-in-out infinite;
+}
+
+.animate-shimmer {
+  background: linear-gradient(90deg, transparent, rgba(255,255,255,0.3), transparent);
+  background-size: 200% 100%;
+  animation: shimmer 2s infinite;
+}
+
+.animate-gradient-shift {
+  background-size: 200% 200%;
+  animation: gradientShift 3s ease infinite;
+}
+
+.animate-ripple {
+  animation: ripple 0.6s ease-out;
+}
+
+.animate-typewriter {
+  animation: typewriter 3s steps(40, end);
+  border-right: 2px solid var(--dimouzika-turquoise);
+  white-space: nowrap;
+  overflow: hidden;
+}
+
+.animate-blink {
+  animation: blink 1s infinite;
+}
+
+/* ===== DELAYS ET DURÉES ===== */
+
+.animate-delay-100 {
+  animation-delay: 0.1s;
+}
+
+.animate-delay-200 {
+  animation-delay: 0.2s;
+}
+
+.animate-delay-300 {
+  animation-delay: 0.3s;
+}
+
+.animate-delay-500 {
+  animation-delay: 0.5s;
+}
+
+.animate-delay-700 {
+  animation-delay: 0.7s;
+}
+
+.animate-delay-1000 {
+  animation-delay: 1s;
+}
+
+.animate-duration-fast {
+  animation-duration: 0.3s;
+}
+
+.animate-duration-normal {
+  animation-duration: 0.6s;
+}
+
+.animate-duration-slow {
+  animation-duration: 1s;
+}
+
+.animate-duration-slower {
+  animation-duration: 2s;
+}
+
+/* ===== EFFETS D'INTERACTION ===== */
+
+.hover-lift {
+  transition: all 0.3s ease;
+}
+
+.hover-lift:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+.hover-rotate {
+  transition: transform 0.5s ease;
+}
+
+.hover-rotate:hover {
+  transform: rotate(360deg);
+}
+
+.hover-glow {
+  transition: all 0.3s ease;
+}
+
+.hover-glow:hover {
+  box-shadow: 0 25px 50px -12px rgba(0, 183, 199, 0.3);
+}
+
+.hover-turquoise {
+  transition: all 0.3s ease;
+}
+
+.hover-turquoise:hover {
+  background-color: var(--dimouzika-turquoise);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.hover-orange {
+  transition: all 0.3s ease;
+}
+
+.hover-orange:hover {
+  background-color: var(--dimouzika-orange);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.active-press {
+  transition: transform 0.15s ease;
+}
+
+.active-press:active {
+  transform: scale(0.95);
+}
+
+.active-bounce {
+  transition: transform 0.15s ease;
+}
+
+.active-bounce:active {
+  animation: bounceIn 0.3s ease-out;
+}
+
+/* ===== ANIMATIONS STAGGERÉES ===== */
+
+.stagger-children > * {
+  animation-delay: var(--stagger-delay, 0s);
+}
+
+.stagger-children > *:nth-child(1) {
+  --stagger-delay: 0s;
+}
+
+.stagger-children > *:nth-child(2) {
+  --stagger-delay: 0.1s;
+}
+
+.stagger-children > *:nth-child(3) {
+  --stagger-delay: 0.2s;
+}
+
+.stagger-children > *:nth-child(4) {
+  --stagger-delay: 0.3s;
+}
+
+.stagger-children > *:nth-child(5) {
+  --stagger-delay: 0.4s;
+}
+
+.stagger-children > *:nth-child(6) {
+  --stagger-delay: 0.5s;
+}
+
+/* ===== ANIMATIONS MUSICALES SPÉCIALES ===== */
+
+.music-visualizer {
+  display: flex;
+  align-items: end;
+  gap: 2px;
+  height: 40px;
+}
+
+.music-bar {
+  width: 4px;
+  background: linear-gradient(to top, var(--dimouzika-turquoise), var(--dimouzika-bleu-ciel));
+  border-radius: 2px;
+  animation: waveMotion 1.5s ease-in-out infinite;
+}
+
+.music-bar:nth-child(1) { animation-delay: 0s; }
+.music-bar:nth-child(2) { animation-delay: 0.1s; }
+.music-bar:nth-child(3) { animation-delay: 0.2s; }
+.music-bar:nth-child(4) { animation-delay: 0.3s; }
+.music-bar:nth-child(5) { animation-delay: 0.4s; }
+.music-bar:nth-child(6) { animation-delay: 0.5s; }
+.music-bar:nth-child(7) { animation-delay: 0.6s; }
+.music-bar:nth-child(8) { animation-delay: 0.7s; }
+
+.floating-notes {
+  position: relative;
+  overflow: hidden;
+}
+
+.floating-note {
+  position: absolute;
+  font-size: 1.5rem;
+  color: var(--dimouzika-turquoise);
+  opacity: 0.3;
+  animation: musicNote 6s ease-in-out infinite;
+}
+
+.floating-note:nth-child(1) { left: 10%; animation-delay: 0s; }
+.floating-note:nth-child(2) { left: 30%; animation-delay: 1s; }
+.floating-note:nth-child(3) { left: 50%; animation-delay: 2s; }
+.floating-note:nth-child(4) { left: 70%; animation-delay: 3s; }
+.floating-note:nth-child(5) { left: 90%; animation-delay: 4s; }
+
+/* ===== LOADING STATES ===== */
+
+.loading-spinner {
+  border: 3px solid rgba(0, 183, 199, 0.3);
+  border-top: 3px solid var(--dimouzika-turquoise);
+  border-radius: 50%;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+.loading-dots {
+  display: flex;
+  gap: 4px;
+}
+
+.loading-dot {
+  width: 8px;
+  height: 8px;
+  background-color: var(--dimouzika-turquoise);
+  border-radius: 50%;
+  animation: dotPulse 1.4s ease-in-out infinite both;
+}
+
+.loading-dot:nth-child(1) { animation-delay: 0s; }
+.loading-dot:nth-child(2) { animation-delay: 0.2s; }
+.loading-dot:nth-child(3) { animation-delay: 0.4s; }
+
+@keyframes dotPulse {
+  0%, 80%, 100% {
+    transform: scale(0);
+    opacity: 0.5;
+  }
+  40% {
+    transform: scale(1);
+    opacity: 1;
+  }
+}
+
+.loading-progress {
+  background: linear-gradient(90deg, var(--dimouzika-turquoise), var(--dimouzika-bleu-ciel));
+  animation: progressFlow 2s ease-in-out infinite;
+}
+
+@keyframes progressFlow {
+  0% { transform: translateX(-100%); }
+  100% { transform: translateX(100%); }
+}
+
+/* ===== OPTIMISATIONS PERFORMANCE ===== */
+
+.will-animate {
+  will-change: transform, opacity;
+}
+
+.gpu-layer {
+  transform: translateZ(0);
+  backface-visibility: hidden;
+  perspective: 1000px;
+}
+
+.smooth-animation {
+  animation-timing-function: cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+/* ===== RESPONSIVE ANIMATIONS ===== */
+
+@media (max-width: 768px) {
+  .animate-mobile-reduced {
+    animation-duration: 0.3s !important;
+  }
+  
+  .hover-lift:hover {
+    transform: translateY(-2px);
+  }
+}
+
+/* ===== PRÉFÉRENCES UTILISATEUR ===== */
+
+@media (prefers-reduced-motion: reduce) {
+  .animate-fade-in-up,
+  .animate-slide-in-left,
+  .animate-slide-in-right,
+  .animate-scale-in,
+  .animate-bounce-in,
+  .animate-rotate-in,
+  .animate-float,
+  .animate-music-note,
+  .animate-wave,
+  .animate-gradient-shift,
+  .music-bar,
+  .floating-note,
+  .loading-spinner {
+    animation: none !important;
+  }
+  
+  .hover-lift:hover,
+  .hover-scale:hover,
+  .hover-rotate:hover {
+    transform: none !important;
+  }
+  
+  * {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+/* ===== DARK MODE ANIMATIONS ===== */
+
+.dark .animate-pulse-glow {
+  animation: pulse-glow-dark 2s ease-in-out infinite;
+}
+
+@keyframes pulse-glow-dark {
+  0%, 100% {
+    opacity: 1;
+    box-shadow: 0 0 20px rgba(0, 183, 199, 0.2);
+  }
+  50% {
+    opacity: 0.8;
+    box-shadow: 0 0 40px rgba(0, 183, 199, 0.4);
+  }
+}
